@@ -21,7 +21,4 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/>
- <img src="https://githubusercontent.com" width="50" height="50" alt="AWS" title="Amazon Web Services" />
- <img src="https://shields.io" alt="AWS" height="40" />
- <img src="https://iconify.design" width="50" height="50" alt="AWS Logo" />
 </p>
